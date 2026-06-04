@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaerne: motocross- och endurostövlar från Italien | Knobby</title>
+<meta name="description" content="Gaerne är en italiensk tillverkare av motocross- och endurostövlar. Se Gaernes stövlar för vuxna och barn hos Knobby.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f7f5f1; --card:#ffffff; --ink:#16150f; --muted:#74716a;
+    --line:#e3ded4; --accent:#cf2017; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.62;-webkit-font-smoothing:antialiased}
+  .display{font-family:Oswald,Inter,sans-serif}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  .badge{position:fixed;top:14px;right:14px;background:var(--ink);color:#fff;font-size:12px;font-weight:600;letter-spacing:.04em;padding:7px 12px;border-radius:2px;z-index:10}
+  .top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .top .kn{font-family:Oswald;font-weight:700;letter-spacing:.02em;color:var(--ink);font-size:16px}
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:0;border-bottom:1px solid var(--line)}
+  .hero .l{padding:56px 56px 56px 0}
+  .hero .r{border-left:1px solid var(--line);padding:0}
+  .hero h1{margin:0 0 22px}
+  .hero h1 .eyebrow{display:block;font-family:Oswald;font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(14px,1.5vw,17px);color:var(--ink);margin:0 0 10px}
+  .hero h1 .display{display:block;font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.96;letter-spacing:.01em}
+  .hero h1 .ol{color:transparent;-webkit-text-stroke:1.6px var(--accent);text-stroke:1.6px var(--accent)}
+  .hero .lead{font-size:18px;color:#34322c;max-width:46ch;margin:0 0 30px}
+  .facts{display:grid;gap:0;border-top:1px solid var(--line)}
+  .facts div{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .facts span{font-family:Oswald;color:var(--accent);font-weight:600;font-size:13px;min-width:26px}
+  .panel{height:100%;min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;
+     background:repeating-linear-gradient(45deg,#fbfaf7 0 14px,#f4f1ea 14px 28px);position:relative}
+  .panel .plate{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 34px}
+  .panel .plate img{height:40px;display:block}
+  .panel .tag{font-family:Oswald;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:var(--muted)}
+  .panel .corner{position:absolute;top:0;right:0;width:0;height:0;border-top:64px solid var(--accent);border-left:64px solid transparent}
+  .sn{display:flex;align-items:center;gap:16px;margin:64px 0 26px}
+  .sn b{font-family:Oswald;color:var(--accent);font-weight:600;font-size:14px}
+  .sn h2{font-family:Oswald;font-weight:700;font-size:clamp(22px,3vw,32px);letter-spacing:-.01em;margin:0}
+  .sn .rule{flex:1;height:1px;background:var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cell{border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 28px;background:var(--card);text-decoration:none;color:inherit;transition:transform .16s,box-shadow .16s,border-color .16s}
+  .cell:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(22,21,15,.10);border-color:#d9d2c4}
+  .cell .ix{font-family:Oswald;font-size:13px;color:var(--muted)}
+  .cell h3{font-family:Oswald;font-weight:600;font-size:20px;margin:30px 0 6px;letter-spacing:-.01em}
+  .cell p{margin:0;font-size:14.5px;color:var(--muted)}
+  .cell .arr{margin-top:18px;color:var(--accent);font-weight:600;font-size:14px}
+  .prose{display:grid;grid-template-columns:1fr 2fr;gap:40px;margin-top:64px;padding-top:30px;border-top:2px solid var(--ink)}
+  .prose .q{font-family:Oswald;font-weight:600;font-size:22px;line-height:1.3;letter-spacing:-.01em}
+  .prose .b p{font-size:17px;color:#34322c;margin:0 0 16px}
+  .faq{max-width:74ch;margin:46px 0 8px}
+  .faq-h{font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:clamp(22px,3vw,30px);letter-spacing:.01em;margin:0 0 18px;color:var(--ink)}
+  .faq-item{border-top:1px solid var(--line);padding:16px 0}
+  .faq-item h3{font-family:Oswald;font-weight:600;font-size:18px;margin:0 0 6px;color:var(--ink)}
+  .faq-item p{margin:0;color:#34322c;font-size:16px;line-height:1.6}
+  .faq-cta{display:inline-block;margin-top:22px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:12px}
+  .cta{margin:62px 0;border:1px solid var(--line);border-radius:22px;background:var(--card);padding:46px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .cta h2{font-family:Oswald;font-weight:700;font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin:0 0 6px}
+  .cta p{margin:0;color:var(--muted)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;padding:15px 28px;border-radius:12px;white-space:nowrap}
+  .btn:hover{background:#e6261c}
+  .note{font-size:13px;color:var(--muted);padding:0 0 48px}
+  @media(max-width:880px){.hero{grid-template-columns:1fr}.hero .l{padding:44px 0}.hero .r{border-left:0;border-top:1px solid var(--line)}.grid{grid-template-columns:1fr 1fr}.prose{grid-template-columns:1fr}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}.cta{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="badge">Knobby brand-sida &middot; förhandsvisning</div>
+<div class="wrap">
+  <div class="top"><span class="kn">KNOBBY</span><span>Hem / Varumärken / <strong style="color:var(--ink)">Gaerne</strong></span></div>
+
+  <header class="hero">
+    <div class="l">
+      <h1><span class="eyebrow">Gaerne</span><span class="display">Tillverkad i <span class="ol">Italien</span></span></h1>
+      <p class="lead">Italiensk tillverkare av stövlar för motocross och enduro. Stövlar för vuxna och barn, byggda för skydd, känsla och hållbarhet.</p>
+      <div class="facts">
+        <div><span>01</span> Italiensk stöveltillverkare</div>
+        <div><span>02</span> Tillverkas i Italien</div>
+        <div><span>03</span> MX- och endurostövlar</div>
+        <div><span>04</span> För vuxna och barn</div>
+      </div>
+    </div>
+    <div class="r">
+      <div class="panel">
+        <div class="corner"></div>
+        <div class="plate"><img src="https://www.knobby.se/media/wysiwyg/Brands/new/gaerne.png" alt="Gaerne"></div>
+        <div class="tag">Motocross &middot; Enduro</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="sn"><b>01</b><h2>Gaerne i sortimentet</h2><div class="rule"></div><a href="#" style="color:var(--accent);text-decoration:none;font-weight:600;font-size:14px">Se alla</a></div>
+  <section class="grid">
+    <a class="cell" href="#"><div class="ix">/ crossstövlar</div><h3>Crossstövlar</h3><p>Stövlar för motocross och bana.</p><div class="arr">Se utbudet &rarr;</div></a>
+    <a class="cell" href="#"><div class="ix">/ endurostövlar</div><h3>Endurostövlar</h3><p>Stövlar byggda för terräng.</p><div class="arr">Se utbudet &rarr;</div></a>
+    <a class="cell" href="#"><div class="ix">/ barnstövlar</div><h3>Barnstövlar</h3><p>Stövlar för juniorer.</p><div class="arr">Se utbudet &rarr;</div></a>
+    <a class="cell" href="#"><div class="ix">/ reservdelar</div><h3>Reservdelar</h3><p>Sulor, spännen och slitdelar.</p><div class="arr">Se utbudet &rarr;</div></a>
+    <a class="cell" href="#"><div class="ix">/ innersulor</div><h3>Innersulor</h3><p>Komfort och passform.</p><div class="arr">Se utbudet &rarr;</div></a>
+    <a class="cell" href="#"><div class="ix">/ vård</div><h3>Skovård</h3><p>Håll stövlarna i form.</p><div class="arr">Se utbudet &rarr;</div></a>
+  </section>
+
+  <section class="prose">
+    <div class="q">"Stövlar tillverkade i Italien, byggda för skydd och känsla."</div>
+    <div class="b">
+      <p>Gaerne är en italiensk tillverkare av stövlar för motocross och enduro. Hos Knobby hittar du Gaernes stövlar för både vuxna och barn, byggda för skydd, känsla och hållbarhet.</p>
+      <p>Gaerne tillverkas i Italien och är känt för passform och kvalitet, från instegsmodeller till stövlar byggda för tävling. Behöver du hjälp att hitta rätt storlek eller modell hjälper din återförsäljare dig vidare.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2 class="faq-h">Vanliga frågor om Gaerne</h2>
+    <div class="faq-item"><h3>Var köper jag Gaerne?</h3><p>Gaerne säljs via Knobbys återförsäljare. Hos din återförsäljare ser du modeller, storlekar och priser, och får hjälp att välja rätt stövel. Hitta din närmaste återförsäljare på Knobbys återförsäljarsida.</p></div>
+    <div class="faq-item"><h3>Vad finns från Gaerne hos Knobby?</h3><p>Hos Knobby hittar du motocross- och endurostövlar tillverkade i Italien från Gaerne, för vuxna och barn. Sortimentet beställs via våra återförsäljare runt om i landet.</p></div>
+    <div class="faq-item"><h3>Kan jag köpa Gaerne direkt av Knobby?</h3><p>Nej, Knobby säljer via återförsäljare och inte direkt till privatpersoner. Du kan se hela Gaerne-sortimentet på sajten och sedan handla hos en återförsäljare nära dig.</p></div>
+    <a class="faq-cta" href="#">Hitta återförsäljare</a>
+  </section>
+
+  <section class="cta">
+    <div><h2>Köp Gaerne hos din återförsäljare</h2><p>Knobby säljer via återförsäljare över hela landet.</p></div>
+    <a class="btn" href="#">Hitta återförsäljare</a>
+  </section>
+
+  <p class="note">Förhandsvisning av Knobbys nya brand-sida (Gaerne). Innehåll och design är som på den riktiga sidan; produktbilder är platshållare.</p>
+</div>
+</body>
+</html>
